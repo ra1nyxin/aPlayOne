@@ -1,6 +1,6 @@
-# aPlay - 嵌入式音乐播放器
+# aPlayOne
 
-这是一个使用 Go 语言和 Fyne GUI 库开发的简单音乐播放器。它能够将音频文件（例如 `星座になれたら - 結束バンド`）嵌入到编译后的可执行文件中，从而实现无需外部音频文件即可播放音乐的功能。
+这是一个使用 Go 和 Fyne GUI 开发的音乐播放器。它能够将音频文件（例如 `星座になれたら - 結束バンド`）嵌入到编译后的可执行文件中，从而实现无需外部音频文件即可播放音乐的功能。
 
 ## 特性
 
@@ -42,7 +42,7 @@
 
 ---
 
-# aPlay - Embedded Music Player
+# aPlayOne - Embedded Music Player
 
 This is a simple music player developed using Go language and Fyne GUI library. It can embed audio files (e.g., `星座になれたら - 結束バンド`) directly into the compiled executable, allowing music playback without external audio files.
 
